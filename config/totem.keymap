@@ -69,7 +69,7 @@
                  &kp Q        &kp W        &kp E         &kp R         &kp T        &kp Y        &kp U            &kp I         &kp O        &kp P
                  &hrm LGUI A  &hrm LALT S  &hrm LCTRL D  &hrm LSHFT F  &kp G        &kp H        &hrm RSHFT J     &hrm RCTRL K  &hrm RALT L  &hrm RGUI SEMICOLON
 &kh_hs_tapdance  &kp Z        &kp X        &kp C         &kp V         &kp B        &kp N        &kp M            &kp COMMA     &kp DOT      &kp FSLH             &kp SQT
-                                           &lt 5 ESCAPE  &lt 2 SPACE   &lt 3 TAB    &lt 4 ENTER  &lt 1 BACKSPACE  &lt 5 DELETE
+                                           &lt 4 ESCAPE  &lt 1 SPACE   &lt 2 TAB    &lt 3 ENTER  &lt 1 BACKSPACE  &lt 4 DELETE
             >;
         };
 
@@ -80,15 +80,6 @@
            &kp N0     &kp NUMBER_4  &kp N5          &kp N6        &kp MINUS       &trans  &kp RIGHT_SHIFT  &kp RCTRL  &kp RIGHT_ALT  &kp RIGHT_GUI
 &kp EQUAL  &kp SLASH  &kp NUMBER_1  &kp NUMBER_2    &kp NUMBER_3  &kp PLUS        &trans  &trans           &trans     &trans         &trans         &trans
                                     &kp LEFT_SHIFT  &trans        &trans          &trans  &trans           &trans
-            >;
-        };
-
-        mathrev {
-            bindings = <
-        &trans        &trans        &trans            &trans          &trans    &kp ASTERISK  &kp N7        &kp N8           &kp N9  &kp DOT
-        &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &trans    &kp MINUS     &kp N4        &kp N5           &kp N6  &kp N0
-&trans  &trans        &trans        &trans            &trans          &trans    &kp PLUS      &kp NUMBER_1  &kp N2           &kp N3  &kp FSLH  &kp EQUAL
-                                    &trans            &trans          &trans    &trans        &trans        &kp RIGHT_SHIFT
             >;
         };
 
@@ -116,7 +107,7 @@
             bindings = <
        &kp F12  &kp F7  &kp F8  &kp F9  &trans             &bt BT_CLR  &bt BT_NXT  &bt BT_PRV  &out OUT_TOG  &trans
        &kp F11  &kp F4  &kp F5  &kp F6  &kp PRINTSCREEN    &caps_word  &kp RSHIFT  &kp RCTRL   &kp RALT      &kp RGUI
-&to 6  &kp F10  &kp F1  &kp F2  &kp F3  &trans             &trans      &trans      &trans      &trans        &trans    &trans
+&to 5  &kp F10  &kp F1  &kp F2  &kp F3  &trans             &trans      &trans      &trans      &trans        &trans    &trans
                         &trans  &trans  &trans             &trans      &trans      &trans
             >;
         };
@@ -126,7 +117,7 @@
           &kp NUMBER_1  &kp N2  &kp N3        &kp N4     &kp N5       &trans  &trans  &trans  &trans  &trans
           &kp LSHFT     &kp A   &kp W         &kp D      &kp F        &trans  &trans  &trans  &trans  &trans
 &kp LALT  &kp LCTRL     &kp X   &kp S         &kp C      &kp V        &trans  &trans  &trans  &trans  &trans  &trans
-                                &lt 8 ESCAPE  &kp SPACE  &lt 7 TAB    &trans  &trans  &trans
+                                &lt 7 ESCAPE  &kp SPACE  &lt 6 TAB    &trans  &trans  &trans
             >;
         };
 
