@@ -100,7 +100,7 @@
             bindings = <
        &kp F12  &kp F7  &kp F8  &kp F9  &trans             &bt BT_CLR  &bt BT_NXT  &bt BT_PRV  &out OUT_TOG  &trans
        &kp F11  &kp F4  &kp F5  &kp F6  &kp PRINTSCREEN    &caps_word  &kp RSHIFT  &kp RCTRL   &kp RALT      &kp RGUI
-&to 9  &kp F10  &kp F1  &kp F2  &kp F3  &trans             &trans      &trans      &trans      &trans        &trans    &trans
+&to 8  &kp F10  &kp F1  &kp F2  &kp F3  &trans             &trans      &trans      &trans      &trans        &trans    &trans
                         &trans  &trans  &trans             &trans      &trans      &trans
             >;
         };
@@ -108,36 +108,27 @@
         mouse {
             bindings = <
         &trans  &trans          &trans          &trans           &trans    &msc SCRL_UP    &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
-        &trans  &mmv MOVE_LEFT  &mmv MOVE_UP    &mmv MOVE_RIGHT  &trans    &msc SCRL_DOWN  &trans     &mo 7      &trans     &trans
-&trans  &trans  &trans          &mmv MOVE_DOWN  &trans           &trans    &trans          &trans     &mo 6      &trans     &trans  &trans
+        &trans  &mmv MOVE_LEFT  &mmv MOVE_UP    &mmv MOVE_RIGHT  &trans    &msc SCRL_DOWN  &trans     &mo 6      &trans     &trans
+&trans  &trans  &trans          &mmv MOVE_DOWN  &trans           &trans    &trans          &trans     &trans     &trans     &trans  &trans
                                 &trans          &trans           &trans    &trans          &trans     &trans
             >;
         };
 
         mouse_slow {
             bindings = <
-        &trans  &trans               &trans               &trans            &trans    &msc MOVE_Y(5)     &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
-        &trans  &mmv (MOVE_X(-100))  &mmv MOVE_Y(100)     &mmv MOVE_X(100)  &trans    &msc (MOVE_Y(-5))  &trans     &trans     &trans     &trans
-&trans  &trans  &trans               &mmv (MOVE_Y(-100))  &trans            &trans    &trans             &trans     &trans     &trans     &trans  &trans
-                                     &trans               &trans            &trans    &trans             &trans     &trans
-            >;
-        };
-
-        mouse_fast {
-            bindings = <
-        &trans  &trans               &trans               &trans            &trans    &msc MOVE_Y(20)     &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
-        &trans  &mmv (MOVE_X(-500))  &mmv MOVE_Y(500)     &mmv MOVE_X(500)  &trans    &msc (MOVE_Y(-20))  &trans     &trans     &trans     &trans
-&trans  &trans  &trans               &mmv (MOVE_Y(-500))  &trans            &trans    &trans              &trans     &trans     &trans     &trans  &trans
-                                     &trans               &trans            &trans    &trans              &trans     &trans
+        &trans  &trans               &trans               &trans            &trans    &msc SCRL_UP    &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans
+        &trans  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_X(200)  &trans    &msc SCRL_DOWN  &trans     &trans     &trans     &trans
+&trans  &trans  &trans               &mmv MOVE_Y(200)     &trans            &trans    &trans          &trans     &trans     &trans     &trans  &trans
+                                     &trans               &trans            &trans    &trans          &trans     &trans
             >;
         };
 
         game {
             bindings = <
-          &kp NUMBER_1  &kp N2  &kp N3         &kp N4     &kp N5       &kp Y         &kp U             &kp I          &kp O    &kp P
-          &kp LSHFT     &kp A   &kp W          &kp D      &kp F        &kp H         &kp J             &kp K          &kp L    &kp SEMI
-&kp LALT  &kp LCTRL     &kp X   &kp S          &kp C      &kp V        &kp N         &kp M             &kp COMMA      &kp DOT  &kp FSLH  &kp SQT
-                                &lt 10 ESCAPE  &kp SPACE  &lt 9 TAB    &lt 13 ENTER  &lt 12 BACKSPACE  &lt 11 DELETE
+          &kp NUMBER_1  &kp N2  &kp N3        &kp N4     &kp N5       &kp Y         &kp U             &kp I          &kp O    &kp P
+          &kp LSHFT     &kp A   &kp W         &kp D      &kp F        &kp H         &kp J             &kp K          &kp L    &kp SEMI
+&kp LALT  &kp LCTRL     &kp X   &kp S         &kp C      &kp V        &kp N         &kp M             &kp COMMA      &kp DOT  &kp FSLH  &kp SQT
+                                &lt 9 ESCAPE  &kp SPACE  &lt 8 TAB    &lt 12 ENTER  &lt 11 BACKSPACE  &lt 10 DELETE
             >;
         };
 
