@@ -150,16 +150,16 @@
             >;
         };
 
-        GAMETYPE {
+        gametype {
             bindings = <
-                 &kp Q            &kp W  &kp E     &kp R      &kp T      &kp Y   &kp U   &kp I   &kp O  &kp P
-                 &hrm LEFT_GUI A  &kp S  &kp D     &kp F      &kp G      &kp H   &kp J   &kp K   &kp L  &kp SEMI
-&kh_hs_tapdance  &kp Z            &kp X  &kp C     &kp V      &kp B      &kp N   &kp M   &kp K   &kp L  &kp DOT   &kp SQT
+                 &kp Q            &kp W  &kp E     &kp R      &kp T      &kp Y   &kp U   &kp I      &kp O    &kp P
+                 &hrm LEFT_GUI A  &kp S  &kp D     &kp F      &kp G      &kp H   &kp J   &kp K      &kp L    &kp SEMI
+&kh_hs_tapdance  &kp Z            &kp X  &kp C     &kp V      &kp B      &kp N   &kp M   &kp COMMA  &kp DOT  &kp SLASH  &kp SQT
                                          &kp BSPC  &kp SPACE  &kp DEL    &trans  &trans  &trans
             >;
         };
 
-        GAMEMATH {
+        gamemath {
             label = "gamemath";
             bindings = <
            &kp DOT    &kp N7        &kp N8          &kp N9        &kp ASTERISK    &trans  &trans           &trans     &trans         &trans
@@ -169,7 +169,7 @@
             >;
         };
 
-        GAMESYMB {
+        gamesymb {
             label = "gamesymb";
             bindings = <
            &kp LEFT_BRACKET       &kp AMPERSAND    &kp ASTRK    &kp LPAR   &kp RIGHT_BRACKET    &trans  &trans     &trans     &trans    &trans
